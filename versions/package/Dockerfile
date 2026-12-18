@@ -6,7 +6,7 @@ ENV PHP_INI_DIR=/usr/local/etc/php \
 
 ARG PHP_BRANCH=7.2
 ARG PHP_VERSION=7.2.34
-ARG PHP_PACKAGE_VERSION=7.2.34-71+debsuryorg13.1+1
+ARG PHP_PACKAGE_VERSION=7.2.34-76+debsuryorg13.1+1
 
 COPY scripts/configure-sury.sh /configure-sury.sh
 RUN export DEBIAN_FRONTEND=noninteractive \

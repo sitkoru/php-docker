@@ -5,7 +5,7 @@ ENV LANG=C.UTF-8 \
     PHPRC=/usr/local/etc/php \
     PHP_INI_SCAN_DIR=:/usr/local/etc/php/conf.d
 
-ARG PHP_PACKAGE_VERSION=5.6.40-110+debsuryorg13.1+1
+ARG PHP_PACKAGE_VERSION=5.6.40-114+debsuryorg13.1+1
 COPY scripts/configure-sury.sh /configure-sury.sh
 RUN export DEBIAN_FRONTEND=noninteractive \
     && sh /configure-sury.sh \
